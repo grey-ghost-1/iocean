@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore four sample coordinates per ocean and inspect the dominant frequency of a generated tone.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>iOcean · Ocean atlas</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><header>iOcean<small>Independent projects / Ocean atlas</small></header>
+<main><section class="hero"><small>Ocean atlas</small><h1>Five oceans. One signal lab.</h1><p>Explore four sample coordinates per ocean and inspect the dominant frequency of a generated tone.</p>
+<div class="controls"><label>Ocean<select id="pick"><option>Pacific</option><option>Atlantic</option><option>Indian</option><option>Southern</option><option>Arctic</option></select></label><label>Tone in Hz<input id="tone" type="range" min="128" max="1024" step="8" value="512"></label></div></section>
+<div aria-live="polite" id="status"></div><div id="out" class=""></div></main>
+<footer><span>Offline edition</span><span>Demonstration data</span></footer>
+<script src="signal-core.js"></script><script src="app.js"></script></body></html>
